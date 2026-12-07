@@ -1,5 +1,7 @@
 # 🏗️ AI Architecture Blueprints
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-ai--architecture--blueprints.vercel.app-00e5ff?style=for-the-badge&logo=vercel&logoColor=black)](https://ai-architecture-blueprints.vercel.app) [![Built by Ramon Cortez](https://img.shields.io/badge/Built%20by-Ramon%20Cortez-00ff9d?style=for-the-badge)](https://linkedin.com/in/ramon-cortez-a227a2112)
+
 **Reference setups for production AI systems — clear diagrams, component specs, and environment templates.**
 
 🔗 **[Live Reference →](https://ai-architecture-blueprints.vercel.app)**
