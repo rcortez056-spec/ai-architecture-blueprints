@@ -4,7 +4,6 @@
 
 **Reference setups for production AI systems — clear diagrams, component specs, and environment templates.**
 
-🔗 **[Live Reference →](https://ai-architecture-blueprints.vercel.app)**
 
 ---
 
